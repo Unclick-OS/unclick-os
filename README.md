@@ -35,4 +35,4 @@ This page is where it will land. We'd like to get the basics right first, so tha
 
 Rules first. What each part must do is written in plain English. There are more than 3,800 rules so far, and over 2,800 of them have an automatic test.
 
-Say hello: hello@unclick.world
+Say hello: kernel@unclickos.com
