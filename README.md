@@ -6,7 +6,7 @@ UnClick OS is designed for AI from the start, not with AI bolted on later. It's 
 
 [unclickos.com](https://unclickos.com)
 
-![The UnClick OS desktop: a dark bay at night with files along the top and a bar along the bottom](https://unclickos.com/share.jpg)
+![The UnClick OS desktop: a dark bay at night with files along the top and a bar along the bottom](desktop.jpg)
 
 *A real screenshot, taken in a test machine in December 2026. The people and files in it are made up.*
 
